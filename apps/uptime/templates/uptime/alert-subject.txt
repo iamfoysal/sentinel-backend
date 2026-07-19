@@ -1,0 +1,1 @@
+Sentinel: {% if is_heartbeat %}heartbeat {% endif %}{{ object.monitor }} {{ status_msg }}

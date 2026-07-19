@@ -1,0 +1,1 @@
+{% if is_expired %}Sentinel: SSL certificate EXPIRED for {{ monitor_name }}{% else %}Sentinel: SSL certificate for {{ monitor_name }} expires in {{ days_remaining }} day{{ days_remaining|pluralize }}{% endif %}

@@ -1,0 +1,6 @@
+Sentinel SSL Certificate Alert
+
+The TLS certificate for {{ monitor_name }} ({{ monitor_url }}) {% if is_expired %}expired on {{ expires_at }}.{% else %}expires on {{ expires_at }} — {{ days_remaining }} day{{ days_remaining|pluralize }} remaining.{% endif %}
+
+View monitor at Sentinel:
+{{ monitor_link }}
